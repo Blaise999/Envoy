@@ -2,7 +2,6 @@ node_modules/
 dist/
 dist-ssr/
 *.local
-!.env.example
 .DS_Store
 *.log
 .vercel
@@ -13,4 +12,7 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 config.bat
-.gitignore
+.env
+.env.*
+!.env.example
+.tmp/
