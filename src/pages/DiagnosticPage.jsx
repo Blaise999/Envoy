@@ -5,10 +5,10 @@
 
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { supabase } from "../libs/supabaseClient";
+import { supabase, supabaseUrl, supabaseAnonKey } from "../libs/supabaseClient";
 
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL || "(not set)";
-const ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY || "";
+const SUPABASE_URL = supabaseUrl || "(not set)";
+const ANON_KEY = supabaseAnonKey || "";
 
 function ts() {
   return new Date().toLocaleTimeString();

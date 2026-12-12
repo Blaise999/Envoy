@@ -17,7 +17,7 @@
 // Row shapes are snake_case in Postgres and camelCase (+ `_id`) on the way out,
 // which is what the components already expect.
 
-import { supabase } from "../libs/supabaseClient";
+import { supabase, supabaseUrl } from "../libs/supabaseClient";
 
 /* ========================================================================== */
 /* Token mirroring                                                            */
@@ -62,7 +62,7 @@ export const setAuthToken = setUserToken;
 export const clearAuthToken = clearUserToken;
 
 export function getApiBase() {
-  return import.meta.env.VITE_SUPABASE_URL || "supabase";
+  return supabaseUrl || "supabase";
 }
 
 /* ========================================================================== */
